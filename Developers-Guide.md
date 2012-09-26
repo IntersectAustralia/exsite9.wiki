@@ -32,10 +32,9 @@ Open Eclipse and 'Import Existing Projects' and point at the root of your exsite
 - Apache Commons lang provides many useful utility classes.
 - Apache Commons logging provides logging capability to EclipseLink.
 - Apache Log4j provides logging capability to ExSite9.
-
-- JUnit provides unit test capabilities
-- Mockito provides capabilities to mock interfaces/classes in unit tests
-- Cobertura provides code coverage metrics
+- JUnit provides unit test capabilities.
+- Mockito provides capabilities to mock interfaces/classes in unit tests.
+- Cobertura provides code coverage metrics.
 
 
 ## Build ExSite9
