@@ -1,10 +1,9 @@
-
 the man is
 # Watched Folders
 The 
 
 # Sorting
-The sort feature enables users to sort files within a group according to four possible __sort types__. The user must select a __sort order__ of either ascending or descending order for any of these search types. The four __sort types__ are:
+The sort feature enables users to sort files within a group according to four possible __sort types__. The user must select a __sort order__ of either ascending or descending, for any of these sort types. The four __sort types__ are:
 
 * __Name__ - this will sort files according to the file names
 * __Size__ - this will sort files according to the size of the files in MB
