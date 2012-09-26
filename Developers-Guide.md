@@ -86,7 +86,7 @@ Output is built to ```<exsite9 home>/pde-build/build/I.Exsite9```
 
 ```<exsite9 home>/exsite9``` contains all the ExSite9 application code. Java packages have been named to advertise their contents.
 
-ExSite9 employs standard Eclipse RCP framework standards in order to operate. ```plugin.xml``` holds the whole application together.
+ExSite9 employs standard Eclipse RCP framework practices in order to operate. ```plugin.xml``` holds the whole application together.
 
 - UI components and menu items are bound to Commands which are triggered when a user wants to do something.
 - Commands have Handlers which are executed in response to a user triggering a command. The package ```au.org.intersect.exsite9.commands.handlers``` contains all the handlers.
