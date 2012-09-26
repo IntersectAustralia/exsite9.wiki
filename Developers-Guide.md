@@ -82,14 +82,22 @@ ant
 
 Output is built to ```<exsite9 home>/pde-build/build/I.Exsite9```
 
-
 # Navigating The Code
 
-TODO: Stuff goes here ...
+```<exsite9 home>/exsite9``` contains all the ExSite9 application code. Java packages have been named to advertise their contents.
 
-# Automated Tests
+ExSite9 employs standard Eclipse RCP framework standards in order to operate. ```plugin.xml``` holds the whole application together.
 
-TODO: Stuff goes here ...
+- UI components and menu items are bound to Commands which are triggered when a user wants to do something.
+- Commands have Handlers which are executed in response to a user triggering a command. The package ```au.org.intersect.exsite9.commands.handlers``` contains all the handlers.
+- Handlers may employ Wizards which are used to get input from the user. The package ```au.org.intersect.exsite9.wizard``` contains all the wizard UI definitions.
+- Once data has been obtained and an action is to be performed, the command handler will use a Service to perform the action. The package ```au.org.intersect.exsite9.service``` contains Services and their interfaces.
+- Services employ Data Access Objects (DAOs) to manipulate the database. The package ```au.org.intersect.exsite9.dao``` contains DAOs.
+- Data Access Objects use the JPA Entity Manager to read/write the database.
+- The package ```au.org.intersect.exsite9.domain``` contains all ExSite9 domain object/jpa entity classes.
+- The UI Views are contained in the package ```au.org.intersect.exsite9.view```
+- The package ```au.org.intersect.exsite9.xml``` contains classes responsible for reading/writing XML.
+- The package ```au.org.intersect.exsite9.zip``` contains classes for building ZIP files.
 
 # Guide For Contributing
 We welcome any contributions to the code base. Please send us a pull request with your changes. Any changes should have accompanying tests, and the full test suite should be passing.
