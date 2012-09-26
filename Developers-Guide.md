@@ -29,7 +29,7 @@ ln -s <exsite9 home>/exsite9/rootfiles/configuration/log4j.xml .
 ln -s <exsite9 home>/exsite9/rootfiles/configuration/ExSite9MetadataSchema.rng .
 ln -s <exsite9 home>/exsite9/rootfiles/configuration/fieldsOfResearch.sql .
 ```
-
+Launch ExSite9 in RUN or DEBUG modes by setting up a 'Eclipse Application' run configuration pointing to the product: au.org.intersect.exsite9.product
 
 ## Key Components
 
