@@ -48,10 +48,40 @@ Launch ExSite9 in RUN or DEBUG modes by setting up a 'Eclipse Application' run c
 - Mockito provides capabilities to mock interfaces/classes in unit tests.
 - Cobertura provides code coverage metrics.
 
-
 ## Build ExSite9
 
-TODO: Stuff goes here ...
+### Developer Build
+The developer build compiles code, runs unit tests and produces unit test & coverage reports but does not build the cross-platform ExSite9 Eclipse RCP Application.
+```
+cd <exsite9 home>/exsite9
+ant -f dev-build.xml
+```
+
+Reports can be found in ```<exsite9 home>/exsite9/build```
+
+### Official Build
+The official build builds dependent modules, compiles code and builds the cross-platform ExSite9 Eclipse RCP applications. A number of steps are involved:
+
+First, build the "libraries" module
+```
+cd <exsite9 home>/exsite9_libraries
+ant
+```
+
+Next, build the "exsite9" plugin module
+```
+cd <exsite9 home>/exsite9
+ant -f pde-build.jar
+```
+
+Next, build the cross-platform ExSite9 RCP applications
+```
+cd <exsite9 home>/pde-build
+ant
+```
+
+Output is built to ```<exsite9 home>/pde-build/build/I.Exsite9```
+
 
 # Navigating The Code
 
