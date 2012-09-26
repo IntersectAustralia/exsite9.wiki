@@ -13,8 +13,6 @@ Setup an environment variable named ECLIPSE_HOME to point to the root of your Ec
 
 To build cross-platform releases of ExSite9, the Eclipse Deltapack must also be installed for Eclipse Indigo v3.7.2 from http://download.eclipse.org/eclipse/downloads/drops/R-3.7.2-201202080800/
 
-## Set up ExSite9 in Eclipse
-
 Open Eclipse and 'Import Existing Projects' and point at the root of your exsite9 source tree. Import the following projects:
 - 3rdParty
 - exsite9
@@ -22,6 +20,23 @@ Open Eclipse and 'Import Existing Projects' and point at the root of your exsite
 - pde-build
 
 ## Key Components
+
+- Eclipse RCP is used to provide a cross-platform UI development kit which builds ontop of the SWT UI toolkit.
+- rcptoolbox is used to provide field validation in Eclipse RCP wizards.
+- HSQLDB is used as the database.
+- EclipseLink is used to provide ORM via JPA.
+- Google Guava provides many useful utility classes.
+- Jing is used to validate XML against RelaxNG formatted XML Schemas
+- Apache Commons Compress is used to build ZIP files since the standard JDK zip utilities do not support extremely large zip files.
+- Apache Commons IO is used to read/write files.
+- Apache Commons lang provides many useful utility classes.
+- Apache Commons logging provides logging capability to EclipseLink.
+- Apache Log4j provides logging capability to ExSite9.
+
+- JUnit provides unit test capabilities
+- Mockito provides capabilities to mock interfaces/classes in unit tests
+- Cobertura provides code coverage metrics
+
 
 ## Build ExSite9
 
