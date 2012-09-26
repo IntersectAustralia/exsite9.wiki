@@ -3,7 +3,9 @@ This document gives an overview of the system for future developers including th
 # Setting Up Your Local Environment
 ## Set up for Java and Eclipse
 
-TODO: Stuff goes here ...
+Install Oracle JDK 1.6 on your target platform.
+
+ExSite9 makes heavy use of Eclipse Rich Client Platform (RCP) distributed with Eclipse Indigo (v3.7.2). Install the 'Eclipse Classic' bundle of Eclipse Indigo - as this bundle includes features required to build RCP functionality. http://www.eclipse.org/downloads/packages/eclipse-classic-372/indigosr2
 
 ## Set up ExSite9
 
