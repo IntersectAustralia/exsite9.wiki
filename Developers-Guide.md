@@ -19,6 +19,18 @@ Open Eclipse and 'Import Existing Projects' and point at the root of your exsite
 - exsite9 Libraries - Contains links to JARs in 3rdParty used by the exsite9 plugin. This was necessary because Eclipse RCP does not like to mix JARs into a plugin.
 - pde-build - Contains build scripts capable of building exsite9 cross-platforms.
 
+Setup symlinks in your Eclipse directory for files required while running/debugging ExSite9.
+
+{{
+cd $ECLIPSE_HOME
+ln -s <exsite9 home>/exsite9/rootfiles/schemas .
+cd $ECLISPE_HOME/configuration
+ln -s <exsite9 home>/exsite9/rootfiles/configuration/log4j.xml .
+ln -s <exsite9 home>/exsite9/rootfiles/configuration/ExSite9MetadataSchema.rng .
+ln -s <exsite9 home>/exsite9/rootfiles/configuration/fieldsOfResearch.sql .
+}}
+
+
 ## Key Components
 
 - Eclipse RCP is used to provide a cross-platform UI development kit which builds ontop of the SWT UI toolkit.
