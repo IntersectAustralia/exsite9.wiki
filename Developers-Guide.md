@@ -14,10 +14,10 @@ Setup an environment variable named ECLIPSE_HOME to point to the root of your Ec
 To build cross-platform releases of ExSite9, the Eclipse Deltapack must also be installed for Eclipse Indigo v3.7.2 from http://download.eclipse.org/eclipse/downloads/drops/R-3.7.2-201202080800/
 
 Open Eclipse and 'Import Existing Projects' and point at the root of your exsite9 source tree. Import the following projects:
-- 3rdParty
-- exsite9
-- exsite9 Libraries
-- pde-build
+- 3rdParty - Provides a place to keep JARs used by exsite9.
+- exsite9 - Contains the eclipse RCP plug-in that is exsite9.
+- exsite9 Libraries - Contains links to JARs in 3rdParty used by the exsite9 plugin. This was necessary because Eclipse RCP does not like to mix JARs into a plugin.
+- pde-build - Contains build scripts capable of building exsite9 cross-platforms.
 
 ## Key Components
 
