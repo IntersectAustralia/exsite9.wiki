@@ -9,7 +9,7 @@ The __create project__ feature can be accessed by the following method:
 
 ### Opening a project
 
-When you startup ExSite9, no project is opened by default. The __open project__ feature can be accessed by the following method:
+When you startup ExSite9 a project is not opened by default. The __open project__ feature can be accessed by the following method:
 
 * From the ExSite9 File menu select __Project__ > __Open__ > Select an project from the list of existing projects > Cick __Finish__  
 
