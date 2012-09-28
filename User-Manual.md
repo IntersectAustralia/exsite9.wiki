@@ -111,6 +111,21 @@ If you wish to assist users and provde information about what a metadata categor
 ### Defining Inextensible Metadata Categories
 If you wish to create a controlled vocabulary and prevent users from later modifying the list of values for that category, you can elect to make that category __inextensible__. If you subsequently export the schema for reuse by other users, they will be prevented from modifying the list of values. This option is quite useful for implementing restrictions imposed by repositories (e.g. list of language codes)
 
+## Applying Metadata (Apply / 
+Once you have created metadata categories, or imported a schema that contains metadata categories, you can begin applying metadata to you files and/or groups.
+
+### Applying Metadata (Controlled Vocabulary Values)
+* __To apply 1 controlled vocabulary value__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Click on one of buttons of controlled vocabulary values (e.g. Country=Australia)
+* __To apply multiple controlled vocabulary values__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Click on multiple buttons of controlled vocabulary values (e.g. Country=Australia)
+
+### Applying Metadata (Basic Freetext Values)
+* __To apply 1 free text value__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select the __free text field__ and enter a value > Click the __Apply__ button
+* __To apply multiple free text values__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select the __free text field__ and enter a value > Click the __Apply__ button > Click the "+" button to add a new free text field and repeat
+
+### Applying Metadata (Freetext Values with Attributes)
+* __To apply 1 free text with attribute value__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select a __role__ from the dropdown list > Select the __free text field__ and enter a value > Click the __Apply__ button
+* __To apply multiple free text with attribute values__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select a __role__ from the dropdown list > Select the __free text field__ and enter a value > Click the __Apply__ button > Click the "+" button to add a new free text field and repeat
+
 ## Managing Groups (Add / Rename / Delete / Create Group From)
 
 Users can create groups within their project to more easily organise and structure files within a project. Groups are logical bandings of files and are meant to assist users to easily organise their files. Placing files within an ExSite9 group has no affect on the file location in the file system.
