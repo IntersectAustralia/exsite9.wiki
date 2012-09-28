@@ -1,3 +1,7 @@
+## General Overview
+ExSite9 is a tool designed to assist researchers to manage their project files and apply metadata to that content.
+
+
 ## Managing Projects (Create / Open / Edit / Export)
 A Project is the highest level of organisation within ExSite9. Before a user can add files or folders they must first create a project. The project contains relevant details such as the __project owner__, __project description__, __collection type__, __project identifier__, __citation information__ etc. To create a project, you must complete the three mandatory fields (Project Name, Name & Email). The rest of the project details are optional. All data included in the project information will be included in any __submission packages__ generated from the project.
 
