@@ -118,7 +118,7 @@ Once you have created metadata categories, or imported a schema that contains me
 * __To apply 1 controlled vocabulary value__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Click on one of buttons of controlled vocabulary values (e.g. Country=Australia)
 * __To apply multiple controlled vocabulary values__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Click on multiple buttons of controlled vocabulary values (e.g. Country=Australia)
 
-### Applying Metadata (Basic Freetext Values)
+### Applying Metadata (Simple Freetext Values)
 * __To apply 1 free text value__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select the __free text field__ and enter a value > Click the __Apply__ button
 * __To apply multiple free text values__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select the __free text field__ and enter a value > Click the __Apply__ button > Click the "+" button to add a new free text field and repeat
 
@@ -165,6 +165,22 @@ Users can __import a folder structure__ by doing the following:
 * From the ExSite9 File menu select: __Folders__ > __Import Folder Structure__ > Select the folder to be imported add from file explorer > Click the __OK__ button 
 
 This will create a grouping hierarchy identical to the one the user selected. The folder selected will be added to the __watched folder list__ for monitoring. The files within the group (and any subgroups) will be added to the imported group.
+
+## Managing Submission Packages (Define / Edit / Delete)
+Users can define __Submissions packages__ to gather all their files, groups, project metadata and file metadata into a compressed ZIP file. This submission package file can be later submitted to a repository for ingest (e.g. RDA), or can simply be used to backup files periodiocally. 
+
+### Accessing this feature
+
+Users can __define a submission package__ by doing the following:
+
+* From the ExSite9 File menu select: __Submission Package__ > __Define Submission Package__  > Enter a __name__ for the submission package > (Optional) Enter a description for the submission package > Click __Next__ > Select the __files and/or groups__ you wish to include >  Click __Finish__
+* Change to the __Submissison Package View__ > Select the __project from the left hand side > Right click and select __Define Submission Package__  > Enter a __name__ for the submission package > (Optional) Enter a description for the submission package > Click __Next__ > Select the __files and/or groups__ you wish to include >  Click __Finish__
+Users can __edit a submission package__ by either of the following methods:
+
+* Change to the __Submissison Package View__ > From the ExSite9 File menu select __Submission Package__ > __Edit Submission Package__  > Change details as required > Click __Finish__
+Users can __define a submission package__ by doing the following:
+* Change to the __Submissison Package View__ > Right click on an existing submission package > Click __Edit Submisison Package__ > Change details as required > Click __Finish__
+
 
 ## Watched Folders  (Add / Remove)
 ExSite9 montitors files within the file system by means of a __Watched Folders__ list. If a user adds a folder to the Watched Folders list, ExSite9 will then monitor the watched folder and any subfolders of that folder. All files from that folder and any subfolders will be added to the __New Files__ group. 
