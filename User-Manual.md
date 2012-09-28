@@ -111,7 +111,7 @@ If you wish to assist users and provde information about what a metadata categor
 ### Defining Inextensible Metadata Categories
 If you wish to create a controlled vocabulary and prevent users from later modifying the list of values for that category, you can elect to make that category __inextensible__. If you subsequently export the schema for reuse by other users, they will be prevented from modifying the list of values. This option is quite useful for implementing restrictions imposed by repositories (e.g. list of language codes)
 
-## Applying Metadata (Apply / 
+## Applying Metadata to Data (Apply / Unapply)
 Once you have created metadata categories, or imported a schema that contains metadata categories, you can begin applying metadata to you files and/or groups.
 
 ### Applying Metadata (Controlled Vocabulary Values)
@@ -125,6 +125,9 @@ Once you have created metadata categories, or imported a schema that contains me
 ### Applying Metadata (Freetext Values with Attributes)
 * __To apply 1 free text with attribute value__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select a __role__ from the dropdown list > Select the __free text field__ and enter a value > Click the __Apply__ button
 * __To apply multiple free text with attribute values__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select a __role__ from the dropdown list > Select the __free text field__ and enter a value > Click the __Apply__ button > Click the "+" button to add a new free text field and repeat
+
+### Unapplying Metadata (Controlled Vocabulary Values)
+* Change to the __Project View__ > Select a file/group (or multiple thereof) from the left hand side > In the metadata browser view, click a __metadata category__ to expand it > __Click__ on an applied metadata value to __unapply__ the value from the file/group
 
 ## Managing Groups (Add / Rename / Delete / Create Group From)
 
@@ -167,19 +170,39 @@ Users can __import a folder structure__ by doing the following:
 This will create a grouping hierarchy identical to the one the user selected. The folder selected will be added to the __watched folder list__ for monitoring. The files within the group (and any subgroups) will be added to the imported group.
 
 ## Managing Submission Packages (Define / Edit / Delete)
-Users can define __Submissions packages__ to gather all their files, groups, project metadata and file metadata into a compressed ZIP file. This submission package file can be later submitted to a repository for ingest (e.g. RDA), or can simply be used to backup files periodiocally. 
+Users can create __Submissions packages__ to gather all their files, groups, project metadata and file metadata into a compressed ZIP file. This submission package file can be later submitted to a repository for ingest (e.g. RDA), or can simply be used to backup files periodiocally. 
 
 ### Accessing this feature
 
-Users can __define a submission package__ by doing the following:
+Users can __define a submission package__ by either of the following methods:
 
-* From the ExSite9 File menu select: __Submission Package__ > __Define Submission Package__  > Enter a __name__ for the submission package > (Optional) Enter a description for the submission package > Click __Next__ > Select the __files and/or groups__ you wish to include >  Click __Finish__
-* Change to the __Submissison Package View__ > Select the __project from the left hand side > Right click and select __Define Submission Package__  > Enter a __name__ for the submission package > (Optional) Enter a description for the submission package > Click __Next__ > Select the __files and/or groups__ you wish to include >  Click __Finish__
+* From the ExSite9 File menu select: __Submission Package__ > __Define Submission Package__  > Enter a __name__ for the submission package > (Optional) Enter a __description__ for the submission package > Click __Next__ > Select the __files and/or groups__ you wish to include >  Click __Finish__
+* Change to the __Submissison Package View__ > Select the __project__ from the left hand side > Right click and select __Define Submission Package__  > Enter a __name__ for the submission package > (Optional) Enter a __description__ for the submission package > Click __Next__ > Select the __files and/or groups__ you wish to include >  Click __Finish__
+
 Users can __edit a submission package__ by either of the following methods:
 
 * Change to the __Submissison Package View__ > From the ExSite9 File menu select __Submission Package__ > __Edit Submission Package__  > Change details as required > Click __Finish__
-Users can __define a submission package__ by doing the following:
 * Change to the __Submissison Package View__ > Right click on an existing submission package > Click __Edit Submisison Package__ > Change details as required > Click __Finish__
+
+Users can __delete a submission package__ by either of the following methods:
+
+* Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > From the ExSite9 File menu select __Submission Package__ > __Delete Submission Package__  > Click __OK__ on the warning message
+* Change to the __Submissison Package View__ > Select the __project__ from the left hand side > Right click and select __Delete Submission Package__  > Click __OK__ on the warning message
+
+## Exporting Submission Packages (Export XML / Export Submission Package)
+Once you have created a submission package in ExSite9, you can then export that Submission package to get a __glimpse in time__ version of that Submission Package. Note that as you change files in your project (e.g. add/remove files to project folders or apply/unapply metadata), the Submission Package will be updated. To get a __fixed point in time__ copy of your data, you will need to export that Submission Package, as the contents may otherwise change over time.
+
+Alternatively, if users wish to only export the submission package metadata they can select to __export XML__ which will only export the XML describing the submission package, but not the files themselves.
+
+Users can __export a submission package__ by either of the following methods:
+
+* Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > From the ExSite9 File menu select __Export ZIP__ > Enter a __location__ where the ZIP will be stored > (Optional) Modify the __file name__ of the ZIP file > Click __Save__
+* Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > Right click and select __Export ZIP__  > Enter a __location__ where the ZIP will be stored > (Optional) Modify the __file name__ of the ZIP file > Click __Save__
+
+Users can __export a submission package xml file__ by either of the following methods:
+
+* Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > From the ExSite9 File menu select __Export XML__ > Enter a __location__ where the XML will be stored > (Optional) Modify the __file name__ of the ZIP file > Click __Save__
+* Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > Right click and select __Export XML__  > Enter a __location__ where the XML will be stored > (Optional) Modify the __file name__ of the XML file > Click __Save__
 
 
 ## Watched Folders  (Add / Remove)
