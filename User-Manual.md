@@ -26,7 +26,7 @@ The __edit project__ feature can be accessed by either of the two following meth
 
 ### Exporting a project
 
-If you wish to export your project details, you can do so by either of the following methods: 
+Exsite9 projects will be exported as a XML file. If you wish to export your project details, you can do so by either of the following methods: 
 
 * Have an existing ExSite9 project open > From the ExSite9 File menu select __Project__ > __Export__ > Select the location where you wish to save the file > Enter a name for exported project > Click __Save__  
 * Have an existing ExSite9 project open > __Select the project__ in the left hand side > Right click on the project and __Export__ > Select the location where you wish to save the file > Enter a name for exported project > Click __Save__  
@@ -116,7 +116,7 @@ If you wish to assist users and provide information about what a metadata catego
 If you wish to create a controlled vocabulary and prevent users from later modifying the list of values for that category, you can elect to make that category __inextensible__. If you subsequently export the schema for reuse by other users, they will be prevented from modifying the list of values. This option is quite useful for implementing restrictions imposed by repositories (e.g. list of language codes)
 
 ## Applying Metadata to Data (Apply / Unapply)
-Once you have created metadata categories, or imported a schema that contains metadata categories, you can begin applying metadata to you files and/or groups.
+Once you have created metadata categories, or imported a schema that contains metadata categories, you can begin applying metadata to your files and/or groups.
 
 ### Applying Metadata (Controlled Vocabulary Values)
 * __To apply 1 controlled vocabulary value__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Click on one of buttons of controlled vocabulary values (e.g. Country=Australia)
@@ -143,8 +143,8 @@ ExSite9 enables users to __add new groups__, __delete groups__, __rename groups_
 
 The __add group__ feature can be accessed by either of the two following methods:
 
-* Select your project or a group > From the ExSite9 File menu select __Group__ > __New Group__ > Enter a name for the new group > Cick __Finish__  
-* Select your project or a group > Right click and select __New Group__ > Enter a name for the new group > Cick __Finish__
+* Select your project or a group > From the ExSite9 File menu select __Group__ > __New Group__ > Enter a name for the new group > Click __Finish__  
+* Select your project or a group > Right click and select __New Group__ > Enter a name for the new group > Click __Finish__
 
 The __delete group__ feature can be accessed by either of the two following methods:
 
@@ -153,13 +153,13 @@ The __delete group__ feature can be accessed by either of the two following meth
 
 The __rename group__ feature can be accessed by either of the two following methods:
 
-* Select a group > From the ExSite9 File menu select __Group__ > __Rename Group__ > Enter the new name for the group > Cick __OK__  
+* Select a group > From the ExSite9 File menu select __Group__ > __Rename Group__ > Enter the new name for the group > Click __OK__  
 * Select a group > Right click and select __Rename Group__ > Enter the new name for the group > Click __OK__
 
 The __create group from__ feature can be accessed by either of the two following methods:
 
-* Select a file/group/multiple files+groups > From the Exsite9 File menu select __Group__ > __Create Group From__ > Enter the name of the new group > Cick __OK__ 
-* Select a file/group/multiple files+groups > Right click select __Create Group From__ > Enter the name of the new group > Cick __OK__
+* Select a file/group/multiple files+groups > From the Exsite9 File menu select __Group__ > __Create Group From__ > Enter the name of the new group > Click __OK__ 
+* Select a file/group/multiple files+groups > Right click select __Create Group From__ > Enter the name of the new group > Click __OK__
 
 
 ## Import Folder Structure 
@@ -174,7 +174,7 @@ Users can __import a folder structure__ by doing the following:
 This will create a grouping hierarchy identical to the one the user selected. The folder selected will be added to the __watched folder list__ for monitoring. The files within the group (and any subgroups) will be added to the imported group.
 
 ## Managing Submission Packages (Define / Edit / Delete)
-Users can create __Submissions packages__ to gather all their files, groups, project metadata and file metadata into a compressed ZIP file. This submission package file can be later submitted to a repository for ingest (e.g. RDA), or can simply be used to backup files periodiocally. 
+Users can create __Submissions packages__ to gather all their files, groups, project metadata and file metadata into a compressed ZIP file. This submission package file can be later submitted to a repository for ingest (e.g. RDA), or can simply be used to backup files periodically. 
 
 ### Accessing this feature
 
@@ -186,7 +186,7 @@ Users can __define a submission package__ by either of the following methods:
 Users can __edit a submission package__ by either of the following methods:
 
 * Change to the __Submissison Package View__ > From the ExSite9 File menu select __Submission Package__ > __Edit Submission Package__  > Change details as required > Click __Finish__
-* Change to the __Submissison Package View__ > Right click on an existing submission package > Click __Edit Submisison Package__ > Change details as required > Click __Finish__
+* Change to the __Submissison Package View__ > Right click on an existing submission package > Click __Edit Submission Package__ > Change details as required > Click __Finish__
 
 Users can __delete a submission package__ by either of the following methods:
 
@@ -210,7 +210,7 @@ Users can __export a submission package xml file__ by either of the following me
 
 
 ## Watched Folders  (Add / Remove)
-ExSite9 montitors files within the file system by means of a __Watched Folders__ list. If a user adds a folder to the Watched Folders list, ExSite9 will then monitor the watched folder and any subfolders of that folder. All files from that folder and any subfolders will be added to the __New Files__ group. 
+ExSite9 monitors files within the file system by means of a __Watched Folders__ list. If a user adds a folder to the Watched Folders list, ExSite9 will then monitor the watched folder and any subfolders of that folder. All files from that folder and any subfolders will be added to the __New Files__ group. 
 
 All files in Watched Folders will be added to the __New Files__ Group in ExSite9. From there, users can move the files into their project and and groups in that project. Once the files have been added to the project, users can then apply metadata to the files.
 
@@ -230,7 +230,7 @@ Users can __remove folders__ from the Watched Folders list by doing the followin
 
 * From the ExSite9 File menu select: __Folders__ > __Edit Watched Folders__ > Select the folder you wish to remove from the left hand side > Click the __Remove__ button > Click the __Yes__ button on the "Remove Folder" warning message > Click the __Finish__ button 
 
-Users can __rename__ or __move__ files in watched folders. To resolve the issue of a __Missing File__ point ExSite9 to new file location by doing the following:
+Users can __rename__ or __move__ files in watched folders. To resolve the issue of a __Missing File__ point ExSite9 to the new file location by doing the following:
 
 * Select the old file (e.g. file1.txt) with a red X mark and right click > Select __Find Missing File__ > Select the new file (e.g. file2.txt) and click __Open__ > Click on __OK__ for the warning message that appears
 
