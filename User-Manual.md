@@ -96,7 +96,7 @@ To create a __free text with attributes metadata category__, do the following
 * Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __New Category__ > Enter a __category title__ (e.g. Agent) > (Optional) Enter a __category description__ > (Optional) Enter a __use__ > (Optional) Enter an __Attribute Name__ (e.g. role) > (Optional) Enter __attribute values__ (e.g. performer/author) > Click __Finish__  
 
 Categories like this will result in XML similar to the example below:
-'<Agent Role="Performer">Johnny Example</Agent>' where "Agent" is the category title, "Role" is the attribute name, "Performer" is the attribute value and "Johnny Example" is the free text value.
+`<Agent Role="Performer">Johnny Example</Agent>` where "Agent" is the category title, "Role" is the attribute name, "Performer" is the attribute value and "Johnny Example" is the free text value.
 
 ### Modifying existing Metadata Categories
 
