@@ -37,7 +37,7 @@ When creating or editing a project you will be asked on the 3rd screen of the wi
 Schemas are XML files which contain a structured list of possible metadata categories. These metadata categories will later be used to apply metadata to your project files and groups. Regardless of whether you import or create a new schema, you will be able to add new metadata categories. If you import an existing schema which has categories defined as __non-extensible__ you will not be able to modify these categories.
 
 ### Creating a __local__ schema
-If you do not have an existing repository schema and wish to create a schema "on the fly" you can create a new schema using ExSite9. This will allow you to define metadata categories as described in the Metadata Categories section. ExSite9 will display the metadata categories and possible values (free-text or controlled vocabularies) in the metadata browser, and you can then apply these metadata values to your project files and groups. You can also export this schema for reuse by other users as described in the 
+If you do not have an existing repository schema and wish to create a schema "on the fly" you can create a new schema using ExSite9. This will allow you to define metadata categories as described in the Metadata Categories section. ExSite9 will display the metadata categories and possible values (free-text or controlled vocabularies) in the metadata browser, and you can then apply these metadata values to your project files and groups. You can also export this schema for reuse by other users as described below.
 
 To __create__ a schema:
 
@@ -58,12 +58,14 @@ When __creating__ a new project, on the 3rd screen of the __edit project wizard_
 When __editing__ an existing project, on the 3rd screen of the __edit project wizard__  
 * Select the 2nd option "Import an existing schema" > Click the __browse__ button > Navigate to the location where the schema is stored > Click __OK__ > Click __Finish__
 
+Please be aware that if you import a new schema into an existing project the categories and metadata assigned to the files and groups will automatically be removed.
+
 ### Exporting a schema 
 After creating a local schema, or modifying an imported schema, you may later wish to export that schema for reuse by other team members, or for use on another machine. You can easily do this using ExSite9.
 
 The __export schema__ feature can be accessed by the following method:
 
-* Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __Schema__ > __Export__ > Select the location where you wish to save the file > Enter a name for the exported schema > Cick __Save__  
+* Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __Schema__ > __Export__ > Select the location where you wish to save the file > Enter a name for the exported schema > Click __Save__  
 
 ## Managing Metadata (New / Edit / Delete)
 Depending on whether you have imported an existing schema which has metadata categories and values defined, or if you have created a new schema (no categories defined), you may already have some metadata categories defined for your project. Regardless of whether you have categories defined already or not, you can always create new metadata categories.
@@ -86,14 +88,14 @@ To create a __simple free text metadata category__, do the following
 * Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __New Category__ > Enter a __category title__ (e.g. Description) > (Optional) Enter a __category description__ > (Optional) Enter a __use__ > Cick __Finish__  
 
 Categories like this will result in XML similar to the example below:
-'<Role>Johnny Example</Role>'
+'<Role>Johnny Example</Role>' where "Role" is the category title and "Johnny Example" is the value assigned by the user.
 
 To create a __free text with attributes metadata category__, do the following
 
-* Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __New Category__ > Enter a __category title__ (e.g. Agent) > (Optional) Enter a __category description__ > (Optional) Enter a __use__ > (Optional) Enter an __Attribute Name__ (e.g. role) > (Optional) Enter __attribute values__ (e.g. performer/author) > Cick __Finish__  
+* Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __New Category__ > Enter a __category title__ (e.g. Agent) > (Optional) Enter a __category description__ > (Optional) Enter a __use__ > (Optional) Enter an __Attribute Name__ (e.g. role) > (Optional) Enter __attribute values__ (e.g. performer/author) > Click __Finish__  
 
 Categories like this will result in XML similar to the example below:
-'<Agent Role="Performer">Johnny Example</Agent>'
+'<Agent Role="Performer">Johnny Example</Agent>' where "Agent" is the category title, "Role" is the attribute name, "Performer" is the attribute value and "Johnny Example" is the free text value.
 
 ### Modifying existing Metadata Categories
 
