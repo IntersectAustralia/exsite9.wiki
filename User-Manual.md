@@ -85,10 +85,11 @@ These metadata categories are useful for metadata categories where you do not kn
 
 To create a __simple free text metadata category__, do the following
 
-* Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __New Category__ > Enter a __category title__ (e.g. Description) > (Optional) Enter a __category description__ > (Optional) Enter a __use__ > Cick __Finish__  
+* Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __New Category__ > Enter a __category title__ (e.g. Description) > (Optional) Enter a __category description__ > (Optional) Enter a __use__ > Click __Finish__  
 
 Categories like this will result in XML similar to the example below:
-'<Role>Johnny Example</Role>' where "Role" is the category title and "Johnny Example" is the value assigned by the user.
+`<Role>Johnny Example</Role>`
+where "Role" is the category title and "Johnny Example" is the value assigned by the user.
 
 To create a __free text with attributes metadata category__, do the following
 
