@@ -13,23 +13,23 @@ The __create project__ feature can be accessed by the following method:
 
 ### Opening a project
 
-When you startup ExSite9 a project is not opened by default. The __open project__ feature can be accessed by the following method:
+When you start up ExSite9 a project is not opened by default. The __open project__ feature can be accessed by the following method:
 
-* From the ExSite9 File menu select __Project__ > __Open__ > Select an project from the list of existing projects > Cick __Finish__  
+* From the ExSite9 File menu select __Project__ > __Open__ > Select a project from the list of existing projects > Click __Finish__  
 
 ### Editing a project
 
 The __edit project__ feature can be accessed by either of the two following methods:
 
-* Have an existing ExSite9 project open > From the ExSite9 File menu select __Project__ > __Edit__ > Change details as required > Cick __Finish__  
-* Have an existing ExSite9 project open > __Select the project__ in the left hand side > Right click on the project and __Edit__ > Change details as required > Cick __Finish__  
+* Have an existing ExSite9 project open > From the ExSite9 File menu select __Project__ > __Edit__ > Change details as required > Click __Finish__  
+* Have an existing ExSite9 project open > __Select the project__ in the left hand side > Right click on the project and __Edit__ > Change details as required > Click __Finish__  
 
 ### Exporting a project
 
 If you wish to export your project details, you can do so by either of the following methods: 
 
-* Have an existing ExSite9 project open > From the ExSite9 File menu select __Project__ > __Export__ > Select the location where you wish to save the file > Enter a name for exported project > Cick __Save__  
-* Have an existing ExSite9 project open > __Select the project__ in the left hand side > Right click on the project and __Export__ > Select the location where you wish to save the file > Enter a name for exported project > Cick __Save__  
+* Have an existing ExSite9 project open > From the ExSite9 File menu select __Project__ > __Export__ > Select the location where you wish to save the file > Enter a name for exported project > Click __Save__  
+* Have an existing ExSite9 project open > __Select the project__ in the left hand side > Right click on the project and __Export__ > Select the location where you wish to save the file > Enter a name for exported project > Click __Save__  
 
 ## Managing Schemas (Create Local / Import Existing / Export)
 When creating or editing a project you will be asked on the 3rd screen of the wizard to either __create a local schema__ or to __import an existing schema__. The option you choose depends on whether you already have an existing schema you wish to use (e.g. provided by the repository to which you will submit your project), or whether you wish to create a new schema. 
@@ -48,7 +48,7 @@ When __editing__ an existing project, on the 3rd screen of the __edit project wi
 * Select the 1st option "Edit a local schema" > Enter a value in the __Schema Name__ field > (Optional) Enter a value in the __Schema Description__ field > (Optional) Enter a value in the __Namespace URL__ field > Click __Finish__
 
 ### Importing an __existing__ schema 
-If you have been provided with a schema that you need to adhere to, you can import an schema and use the metadata categories and formatting defined in that scheme. ExSite9 will display the metadata categories and possible values (free-text or controlled vocabularies) in the metadata browser, and you can then apply these metadata values to your project files and groups.
+If you have been provided with a schema that you need to adhere to, you can import a schema and use the metadata categories and formatting defined in that schema. ExSite9 will display the metadata categories and possible values (free-text or controlled vocabularies) in the metadata browser, and you can then apply these metadata values to your project files and groups.
 
 To __import__ a local schema:
 
@@ -63,7 +63,7 @@ After creating a local schema, or modifying an imported schema, you may later wi
 
 The __export schema__ feature can be accessed by the following method:
 
-* Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __Schema__ > __Export__ > Select the location where you wish to save the file > Enter a name for exported schema > Cick __Save__  
+* Have your project open in ExSite9 > From the ExSite9 File menu select __Metadata__ > __Schema__ > __Export__ > Select the location where you wish to save the file > Enter a name for the exported schema > Cick __Save__  
 
 ## Managing Metadata (New / Edit / Delete)
 Depending on whether you have imported an existing schema which has metadata categories and values defined, or if you have created a new schema (no categories defined), you may already have some metadata categories defined for your project. Regardless of whether you have categories defined already or not, you can always create new metadata categories.
@@ -72,7 +72,7 @@ Depending on whether you have imported an existing schema which has metadata cat
 There are two types of metadata categories that are used in Exsite9, and the usage depends on the type of metadata you wish to apply to your project files. The two types of categories are __controlled vocabularies__ and __free text_. For both types of categories, there is only 1 mandatory data field __category title__. 
 
 ### Defining Controlled Vocabulary Metadata Categories
-These metadata categories are useful for predefined lists, e.g. lists of language codes, lists of countries etc. To create a controlled vocabulary, do the following
+These metadata categories are useful for predefined lists, e.g. list of language codes, list of countries etc. To create a controlled vocabulary, do the following
 
 To create a __controlled vocabulary metadata category__, do the following
 
@@ -110,7 +110,7 @@ You can delete existing categories by either of the two following methods:
 *  From the ExSite9 File menu select __Metadata__ > __Delete Category__ > Select a category from the list of categories > Click the __delete__ button > Click __Finish__
 
 ### Defining Metadata Category tooltips
-If you wish to assist users and provde information about what a metadata category was intended for, or how a it should be used, you can provide this information when creating/editing a metadata category by entering a value in the __Category Description__ field. The information entered in this field will appear as a tooltip for that category.
+If you wish to assist users and provide information about what a metadata category was intended for, or how it should be used, you can provide this information when creating/editing a metadata category by entering a value in the __Category Description__ field. The information entered in this field will appear as a tooltip for that category.
 
 ### Defining Inextensible Metadata Categories
 If you wish to create a controlled vocabulary and prevent users from later modifying the list of values for that category, you can elect to make that category __inextensible__. If you subsequently export the schema for reuse by other users, they will be prevented from modifying the list of values. This option is quite useful for implementing restrictions imposed by repositories (e.g. list of language codes)
@@ -273,3 +273,4 @@ You can define the refresh rate (in minutes) for how often ExSite9 will check yo
 The __preferences__ feature can be accessed by doing the following:
 
 * From the ExSite9 File menu select: __Files__ > __Preferences__ > Enter a value (minutes) in the __Refresh Interval__ field > Click __OK__
+ 
