@@ -133,6 +133,9 @@ Once you have created metadata categories, or imported a schema that contains me
 * __To apply 1 free text with attribute value__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select a __role__ from the dropdown list > Select the __free text field__ and enter a value > Click the __Apply__ button
 * __To apply multiple free text with attribute values__: Select a file/group (or multiple files/groups) in the left hand side __Project View__ > Click on a __Metadata Title Description__ to expand that category > Select a __role__ from the dropdown list > Select the __free text field__ and enter a value > Click the __Apply__ button > Click the "+" button to add a new free text field and repeat
 
+
+Please note that you cannot apply category metadata to the Project entity and to the "New Files" group.
+
 ### Unapplying Metadata (Controlled Vocabulary Values)
 * Change to the __Project View__ > Select a file/group (or multiple thereof) from the left hand side > In the metadata browser view, click a __metadata category__ to expand it > __Click__ on an applied metadata value to __unapply__ the value from the file/group
 
@@ -148,6 +151,7 @@ The __add group__ feature can be accessed by either of the two following methods
 
 * Select your project or a group > From the ExSite9 File menu select __Group__ > __New Group__ > Enter a name for the new group > Click __Finish__  
 * Select your project or a group > Right click and select __New Group__ > Enter a name for the new group > Click __Finish__
+
 
 The __delete group__ feature can be accessed by either of the two following methods:
 
