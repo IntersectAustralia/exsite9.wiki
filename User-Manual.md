@@ -155,8 +155,8 @@ The __add group__ feature can be accessed by either of the two following methods
 
 The __delete group__ feature can be accessed by either of the two following methods:
 
-* Select a group > From the ExSite9 File menu select __Group__ > __Delete Group__ > Cick __OK__ on the warning message
-* Select a group > Right click and select __Delete Group__ > Cick __OK__ on the warning message 
+* Select a group > From the ExSite9 File menu select __Group__ > __Delete Group__ > Click __OK__ on the warning message
+* Select a group > Right click and select __Delete Group__ > Click __OK__ on the warning message 
 
 The __rename group__ feature can be accessed by either of the two following methods:
 
@@ -210,9 +210,9 @@ Users can __export a submission package__ by either of the following methods:
 * Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > From the ExSite9 File menu select __Export ZIP__ > Enter a __location__ where the ZIP will be stored > (Optional) Modify the __file name__ of the ZIP file > Click __Save__
 * Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > Right click and select __Export ZIP__  > Enter a __location__ where the ZIP will be stored > (Optional) Modify the __file name__ of the ZIP file > Click __Save__
 
-Users can __export a submission package xml file__ by either of the following methods:
+Users can __export a submission package XML file__ by either of the following methods:
 
-* Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > From the ExSite9 File menu select __Export XML__ > Enter a __location__ where the XML will be stored > (Optional) Modify the __file name__ of the ZIP file > Click __Save__
+* Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > From the ExSite9 File menu select __Export XML__ > Enter a __location__ where the XML will be stored > (Optional) Modify the __file name__ of the XML file > Click __Save__
 * Change to the __Submissison Package View__ > Select the __submission package__ from the left hand side > Right click and select __Export XML__  > Enter a __location__ where the XML will be stored > (Optional) Modify the __file name__ of the XML file > Click __Save__
 
 
@@ -225,7 +225,7 @@ If changes are made to files within watched folders (e.g. add file, rename file,
 * If a user __adds__ a file to a watched folder --> ExSite9 will add the file to the __new files__ folder tooltip denoting that it has __no metadata associated__
 * If a user __deletes__ a file from a watched folder --> ExSite9 will show the file with a red X mark indicating it is missing, and a tooltip denoting that the __file is missing__
 * If a user __renames__ a file (e.g. file1.txt renamed file2.txt) in a watched folder --> ExSite9 will show the old file (e.g. file1.txt) with a red X mark indicating it is missing, and a tooltip denoting that the __file is missing__. The renamed file will appear as a new file in the __New Files__ group. 
-* If a user __moves__ a file (e.g. C:\WatchedFolder1\file1.txt moved to C:\WatchedFolder1\file2.txt) to another watched folder --> ExSite9 will show the old file (e.g. C:\WatchedFolder1\file1.txt) with a red X mark indicating it is missing, and a tooltip denoting that the __file is missing__. The moved file (e.g. C:\WatchedFolder1\file2.txt) will appear as a new file in the __New Files__ group. 
+* If a user __moves__ a file (e.g. C:\WatchedFolder1\file1.txt moved to C:\WatchedFolder2\file1.txt) to another watched folder --> ExSite9 will show the old file (e.g. C:\WatchedFolder1\file1.txt) with a red X mark indicating it is missing, and a tooltip denoting that the __file is missing__. The moved file (e.g. C:\WatchedFolder2\file1.txt) will appear as a new file in the __New Files__ group. 
 
 ### Accessing this feature
 
@@ -236,6 +236,8 @@ Users can __add folders__ from the Watched Folders list by doing the following:
 Users can __remove folders__ from the Watched Folders list by doing the following:
 
 * From the ExSite9 File menu select: __Folders__ > __Edit Watched Folders__ > Select the folder you wish to remove from the left hand side > Click the __Remove__ button > Click the __Yes__ button on the "Remove Folder" warning message > Click the __Finish__ button 
+
+Please note if you remove folders from the Watched Folders list it will also remove all the files and associated metadata that belongs to the files within that folder.
 
 Users can __rename__ or __move__ files in watched folders. To resolve the issue of a __Missing File__ point ExSite9 to the new file location by doing the following:
 
