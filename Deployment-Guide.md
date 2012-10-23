@@ -1,5 +1,7 @@
 ExSite9 is packaged as a zip file.
 
+The zip files are available here: [[Install Packages]]
+
 The only requirement is that the target machine has Oracle Java 6 installed.
 
 ## Deployment
